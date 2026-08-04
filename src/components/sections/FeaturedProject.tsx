@@ -1,37 +1,7 @@
-"use client";
-
-import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import {
-  Check,
-  TrendingUp,
-  Laptop,
-  Smartphone,
-  ExternalLink,
-} from "lucide-react";
+import { Check, TrendingUp, ExternalLink } from "lucide-react";
 import Image from "next/image";
 
 export default function FeaturedProject() {
-  const [activeTab, setActiveTab] = useState<"desktop" | "dashboard" | "mobile">(
-    "desktop"
-  );
-
-  const tabs = [
-    {
-      id: "desktop" as const,
-      label: "Desktop E-Store",
-      icon: <Laptop className="h-4 w-4" />,
-      image: "/cosmodecor-desktop.jpg",
-      caption: "CosmoDecorPK — Live Desktop Homepage",
-    },
-    {
-      id: "mobile" as const,
-      label: "Mobile View",
-      icon: <Smartphone className="h-4 w-4" />,
-      image: "/cosmodecor-mobile.jpg",
-      caption: "CosmoDecorPK — Responsive Mobile Shopping Interface",
-    },
-  ];
 
   const features = [
     "Full-featured e-commerce shopping workflow",
@@ -141,24 +111,6 @@ export default function FeaturedProject() {
 
           {/* Showcase Side (7 columns) */}
           <div className="lg:col-span-7 w-full flex flex-col gap-6">
-            {/* Tab Selectors */}
-            <div className="flex flex-wrap gap-2 p-1.5 rounded-2xl border border-border bg-muted/30 dark:bg-slate-900/10 backdrop-blur-md self-start">
-              {tabs.map((tab) => (
-                <button
-                  key={tab.id}
-                  onClick={() => setActiveTab(tab.id)}
-                  className={`flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold transition-all duration-300 active:scale-95 cursor-pointer ${
-                    activeTab === tab.id
-                      ? "bg-primary text-white shadow-md shadow-primary/10"
-                      : "text-muted-foreground hover:text-foreground hover:bg-muted/50"
-                  }`}
-                >
-                  {tab.icon}
-                  {tab.label}
-                </button>
-              ))}
-            </div>
-
             {/* Image mock framework */}
             <div className="relative aspect-video w-full rounded-2xl border border-border/80 bg-background shadow-2xl overflow-hidden glass-panel">
               {/* Mock browser header */}
@@ -169,46 +121,26 @@ export default function FeaturedProject() {
                   <div className="h-2.5 w-2.5 rounded-full bg-green-400" />
                 </div>
                 <div className="text-[10px] text-muted-foreground font-mono bg-background/50 px-4 py-0.5 rounded-md border border-border/10">
-                  {activeTab === "desktop"
-                    ? "cosmodecor.pk"
-                    : activeTab === "dashboard"
-                    ? "admin.cosmodecor.pk"
-                    : "m.cosmodecor.pk"}
+                  cosmodecor.pk
                 </div>
                 <div className="w-12" />
               </div>
 
-              {/* Slider content */}
+              {/* Static image */}
               <div className="relative w-full h-[calc(100%-37px)] bg-muted/20">
-                <AnimatePresence mode="wait">
-                  {tabs.map(
-                    (tab) =>
-                      activeTab === tab.id && (
-                        <motion.div
-                          key={tab.id}
-                          initial={{ opacity: 0, scale: 0.99 }}
-                          animate={{ opacity: 1, scale: 1 }}
-                          exit={{ opacity: 0, scale: 0.99 }}
-                          transition={{ duration: 0.3 }}
-                          className="absolute inset-0 w-full h-full flex flex-col justify-center"
-                        >
-                          <Image
-                            src={tab.image}
-                            alt={tab.caption}
-                            fill
-                            sizes="(max-w-1024px) 100vw, 800px"
-                            className="object-cover object-center"
-                            priority
-                          />
-                        </motion.div>
-                      )
-                  )}
-                </AnimatePresence>
+                <Image
+                  src="/cosmodecor-desktop.jpg"
+                  alt="CosmoDecorPK — Live Desktop Homepage"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 800px"
+                  className="object-cover object-center"
+                  priority
+                />
               </div>
             </div>
             {/* Caption */}
             <div className="text-center text-xs text-muted-foreground font-semibold flex items-center justify-center gap-1">
-              <span>{tabs.find((t) => t.id === activeTab)?.caption}</span>
+              <span>CosmoDecorPK — Live Desktop Homepage</span>
               <ExternalLink className="h-3 w-3 text-muted-foreground/60" />
             </div>
           </div>

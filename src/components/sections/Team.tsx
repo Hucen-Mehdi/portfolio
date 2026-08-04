@@ -28,7 +28,7 @@ export default function Team() {
       socials: {
         github: "https://github.com",
         linkedin: "https://linkedin.com",
-        email: "mailto:hussain@auradevs.com",
+        email: "mailto:hussain@steadystatedev.com",
       },
     },
     {
@@ -50,7 +50,7 @@ export default function Team() {
       ],
       socials: {
         linkedin: "https://linkedin.com",
-        email: "mailto:daud@auradevs.com",
+        email: "mailto:daud@steadystatedev.com",
       },
     },
   ];
@@ -198,7 +198,7 @@ export default function Team() {
                       <Mail className="h-4 w-4" />
                     </a>
                   )}
-                  <span className="ml-auto text-xs text-muted-foreground font-medium">Aura Devs</span>
+                  <span className="ml-auto text-xs text-muted-foreground font-medium">Steady State Dev</span>
                 </div>
               </div>
             </motion.div>

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { Github, Linkedin, Mail, Phone, ArrowUpRight, Globe } from "lucide-react";
 
 export default function Footer() {
@@ -27,19 +28,23 @@ export default function Footer() {
         
         {/* Column 1: Logo & copyright (4/12 cols) */}
         <div className="lg:col-span-4 flex flex-col gap-4">
-          <Link href="#home" className="flex items-center gap-2 group self-start">
-            <div className="h-8 w-8 rounded-xl bg-primary flex items-center justify-center text-white font-black text-sm shadow-md shadow-primary/20">
-              A
-            </div>
+          <Link href="#home" className="flex items-center gap-2.5 group self-start">
+            <Image
+              src="/logo.jpg"
+              alt="Steady State Dev Logo"
+              width={32}
+              height={32}
+              className="rounded-xl shadow-md shadow-primary/20"
+            />
             <span className="font-sans font-bold text-lg tracking-tight text-foreground">
-              Aura<span className="text-primary">Devs</span>
+              Steady State<span className="text-primary"> Dev</span>
             </span>
           </Link>
           <p className="text-xs sm:text-sm text-muted-foreground max-w-sm leading-relaxed">
             A premium digital agency engineering bespoke, high-performance web solutions, e-commerce applications, and business automations that accelerate enterprise growth.
           </p>
           <p className="text-xs text-muted-foreground mt-4 font-medium">
-            &copy; {currentYear} Aura Devs. All rights reserved.
+            &copy; {currentYear} Steady State Dev. All rights reserved.
           </p>
         </div>
 
@@ -86,18 +91,18 @@ export default function Footer() {
           </h4>
           <div className="flex flex-col gap-3">
             <a
-              href="mailto:hello@auradevs.com"
+              href="mailto:hello@steadystatedev.com"
               className="flex items-center gap-2 text-xs sm:text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
             >
               <Mail className="h-4 w-4 shrink-0 text-primary" />
-              <span>hello@auradevs.com</span>
+              <span>hello@steadystatedev.com</span>
             </a>
             <a
-              href="tel:+923001234567"
+              href="tel:+923044402111"
               className="flex items-center gap-2 text-xs sm:text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
             >
               <Phone className="h-4 w-4 shrink-0 text-indigo-500" />
-              <span>+92 300 1234567</span>
+              <span>+92 304 4402111</span>
             </a>
           </div>
 

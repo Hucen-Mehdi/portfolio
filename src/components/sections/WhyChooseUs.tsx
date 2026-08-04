@@ -81,7 +81,7 @@ export default function WhyChooseUs() {
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
           <span className="text-primary font-bold text-xs uppercase tracking-widest mb-3 block">
-            Why Aura Devs
+            Why Steady State Dev
           </span>
           <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-foreground">
             Bespoke Quality in Every Byte

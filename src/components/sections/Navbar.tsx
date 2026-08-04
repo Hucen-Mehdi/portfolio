@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import ThemeToggle from "../ui/ThemeToggle";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -43,12 +44,16 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
-        <Link href="#home" className="flex items-center gap-2 group">
-          <div className="h-9 w-9 rounded-xl bg-primary flex items-center justify-center text-white font-black text-lg shadow-lg shadow-primary/25 group-hover:scale-105 transition-transform duration-300">
-            A
-          </div>
+        <Link href="#home" className="flex items-center gap-2.5 group">
+          <Image
+            src="/logo.jpg"
+            alt="Steady State Dev Logo"
+            width={36}
+            height={36}
+            className="rounded-xl shadow-lg shadow-primary/25 group-hover:scale-105 transition-transform duration-300"
+          />
           <span className="font-sans font-bold text-xl tracking-tight text-foreground">
-            Aura<span className="text-primary">Devs</span>
+            Steady State<span className="text-primary"> Dev</span>
           </span>
         </Link>
 

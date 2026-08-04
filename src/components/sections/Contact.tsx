@@ -124,8 +124,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <span className="text-[10px] uppercase font-bold tracking-wider text-muted-foreground block">Email Us</span>
-                  <a href="mailto:hello@auradevs.com" className="text-sm font-semibold text-foreground hover:underline">
-                    hello@auradevs.com
+                  <a href="mailto:hello@steadystatedev.com" className="text-sm font-semibold text-foreground hover:underline">
+                    hello@steadystatedev.com
                   </a>
                 </div>
               </motion.div>
@@ -142,8 +142,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <span className="text-[10px] uppercase font-bold tracking-wider text-muted-foreground block">Call or WhatsApp</span>
-                  <a href="tel:+923001234567" className="text-sm font-semibold text-foreground hover:underline">
-                    +92 300 1234567
+                  <a href="tel:+923044402111" className="text-sm font-semibold text-foreground hover:underline">
+                    +92 304 4402111
                   </a>
                 </div>
               </motion.div>
@@ -291,7 +291,7 @@ export default function Contact() {
                           value={formData.phone}
                           onChange={handleChange}
                           disabled={status === "submitting"}
-                          placeholder="+92 300 1234567"
+                          placeholder="+92 304 4402111"
                           className="w-full px-4 py-3 rounded-xl border border-border bg-background/50 focus:outline-none focus:ring-2 focus:border-primary focus:ring-primary/10 transition-all duration-200 text-sm"
                         />
                       </div>

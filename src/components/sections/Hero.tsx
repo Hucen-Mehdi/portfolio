@@ -103,7 +103,7 @@ export default function Hero() {
                 <div className="h-3 w-3 rounded-full bg-green-400/80" />
               </div>
               <div className="flex items-center px-4 py-1 rounded-lg bg-background/40 border border-border/20 text-[10px] text-muted-foreground w-1/2 justify-center font-mono">
-                auradevs.com/dashboard
+                steadystatedev.com/dashboard
               </div>
               <div className="w-9" />
             </div>
@@ -114,7 +114,7 @@ export default function Hero() {
               <aside className="w-14 sm:w-16 border-r border-border/40 p-3 flex flex-col items-center justify-between">
                 <div className="flex flex-col gap-5 w-full items-center">
                   <div className="h-7 w-7 rounded-lg bg-primary/10 flex items-center justify-center text-primary font-bold text-xs">
-                    AD
+                    SS
                   </div>
                   <nav className="flex flex-col gap-4 w-full items-center">
                     <div className="p-2 rounded-lg bg-primary/10 text-primary cursor-pointer transition-colors duration-200">

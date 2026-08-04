@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Aura Devs | Premium Web Development & Automation Agency",
+  title: "Steady State Dev | Premium Web Development & Automation Agency",
   description: "We design and build bespoke, high-performance websites, enterprise-grade admin dashboards, custom e-commerce systems, and digital automations. Handcrafted by Hussain Mehdi and Daud Asif.",
   keywords: [
     "premium web development agency",
@@ -27,17 +27,17 @@ export const metadata: Metadata = {
     { name: "Muhammad Hussain Mehdi", url: "https://github.com/mhussainmehdi" },
     { name: "Daud Asif" }
   ],
-  creator: "Aura Devs",
+  creator: "Steady State Dev",
   openGraph: {
-    title: "Aura Devs | Premium Web Development & Automation Agency",
+    title: "Steady State Dev | Premium Web Development & Automation Agency",
     description: "We build bespoke, ultra-fast websites, dashboards, e-commerce, and workflow automation. Elevate your brand with premium custom software.",
     type: "website",
     locale: "en_US",
-    siteName: "Aura Devs"
+    siteName: "Steady State Dev"
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aura Devs | Premium Web Development & Automation Agency",
+    title: "Steady State Dev | Premium Web Development & Automation Agency",
     description: "We build bespoke, ultra-fast websites, dashboards, e-commerce, and workflow automation. Elevate your brand with premium custom software."
   }
 };

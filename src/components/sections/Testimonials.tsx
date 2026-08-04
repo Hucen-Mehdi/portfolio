@@ -10,7 +10,7 @@ export default function Testimonials() {
       name: "Sarah Jenkins",
       role: "Founder, CosmoDecorPK",
       quote:
-        "Aura Devs completely revolutionized our online business. The custom storefront and admin panel Hussain engineered simplified our stock tracking and processed over PKR 1.5M in sales in just four months. Their visual quality is second to none!",
+        "Steady State Dev completely revolutionized our online business. The custom storefront and admin panel Hussain engineered simplified our stock tracking and processed over PKR 1.5M in sales in just four months. Their visual quality is second to none!",
       image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop",
       stars: 5,
     },
@@ -18,7 +18,7 @@ export default function Testimonials() {
       name: "Bilal K. Siddiqui",
       role: "Operations Director, Apex Retail",
       quote:
-        "We contracted Aura Devs to create our centralized inventory dashboard. The application is lightning fast and has automated our spreadsheets completely, saving us 20+ hours of manual updates every week. They are true masters of Next.js.",
+        "We contracted Steady State Dev to create our centralized inventory dashboard. The application is lightning fast and has automated our spreadsheets completely, saving us 20+ hours of manual updates every week. They are true masters of Next.js.",
       image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=150&auto=format&fit=crop",
       stars: 5,
     },
@@ -26,7 +26,7 @@ export default function Testimonials() {
       name: "Ayesha Mahmood",
       role: "Managing Director, Zenith Logics",
       quote:
-        "Aura Devs' refusal to use templates meant we got a 100% custom-tailored database system representing our exact shipping logic. The responsive design on tablets is outstanding. The enterprise client support has been top tier.",
+        "Steady State Dev's refusal to use templates meant we got a 100% custom-tailored database system representing our exact shipping logic. The responsive design on tablets is outstanding. The enterprise client support has been top tier.",
       image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=150&auto=format&fit=crop",
       stars: 5,
     },
