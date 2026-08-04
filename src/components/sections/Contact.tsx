@@ -49,8 +49,18 @@ export default function Contact() {
 
     setStatus("submitting");
 
-    // Simulate API request delay for Next.js Serverless Function
-    setTimeout(() => {
+    // Real API call to the new Next.js endpoint
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+
+      if (!response.ok) {
+        throw new Error("Failed to send message");
+      }
+
       setStatus("success");
       
       // Fire premium celebratory confetti
@@ -69,7 +79,11 @@ export default function Contact() {
         phone: "",
         message: "",
       });
-    }, 1800);
+    } catch (error) {
+      console.error(error);
+      setStatus("error");
+      setErrors({ form: "Something went wrong. Please try again or email us directly." });
+    }
   };
 
   return (
@@ -211,6 +225,11 @@ export default function Contact() {
                     className="flex flex-col gap-5"
                     noValidate
                   >
+                    {errors.form && (
+                      <div className="p-4 rounded-xl bg-red-500/10 border border-red-500/20 text-red-500 text-sm font-semibold text-center mb-2">
+                        {errors.form}
+                      </div>
+                    )}
                     <div className="flex flex-col sm:flex-row gap-4">
                       {/* Name */}
                       <div className="flex flex-col gap-1.5 flex-1">

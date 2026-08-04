@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Code2, TrendingUp } from "lucide-react";
+import { Github, Mail, Code2, TrendingUp } from "lucide-react";
 
 export default function Team() {
   const members = [
@@ -26,9 +26,8 @@ export default function Team() {
         "AI Integrations",
       ],
       socials: {
-        github: "https://github.com",
-        linkedin: "https://linkedin.com",
-        email: "mailto:hussain@steadystatedev.com",
+        github: "https://github.com/Hucen-Mehdi",
+        email: "mailto:steadystatedev@gmail.com",
       },
     },
     {
@@ -49,8 +48,7 @@ export default function Team() {
         "Project Management",
       ],
       socials: {
-        linkedin: "https://linkedin.com",
-        email: "mailto:daud@steadystatedev.com",
+        email: "mailto:steadystatedev@gmail.com",
       },
     },
   ];
@@ -178,17 +176,7 @@ export default function Team() {
                       <Github className="h-4 w-4" />
                     </a>
                   )}
-                  {member.socials.linkedin && (
-                    <a
-                      href={member.socials.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="p-2 rounded-lg bg-muted/40 hover:bg-primary/10 hover:text-primary border border-border/40 text-muted-foreground transition-all duration-300 active:scale-95"
-                      aria-label="LinkedIn"
-                    >
-                      <Linkedin className="h-4 w-4" />
-                    </a>
-                  )}
+
                   {member.socials.email && (
                     <a
                       href={member.socials.email}

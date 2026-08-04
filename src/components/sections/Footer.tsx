@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Github, Linkedin, Mail, Phone, ArrowUpRight, Globe } from "lucide-react";
+import { Github, Mail, Phone, ArrowUpRight, Globe } from "lucide-react";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -117,15 +117,7 @@ export default function Footer() {
             >
               <Github className="h-4 w-4" />
             </a>
-            <a
-              href="https://linkedin.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 rounded-lg border border-border/80 bg-muted/40 hover:bg-primary/10 hover:text-primary transition-all duration-300 text-muted-foreground"
-              aria-label="LinkedIn"
-            >
-              <Linkedin className="h-4 w-4" />
-            </a>
+
             <a
               href="https://twitter.com"
               target="_blank"
