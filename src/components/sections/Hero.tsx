@@ -73,13 +73,16 @@ export default function Hero() {
             >
               View Portfolio
             </Link>
-            <Link
-              href="#contact"
-              className="flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl border border-border bg-card/45 backdrop-blur-md text-foreground text-base font-semibold hover:bg-muted/50 active:scale-98 transition-all duration-300 shadow-sm"
+            <button
+              onClick={() => {
+                const el = document.getElementById("contact");
+                if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+              }}
+              className="flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl border border-border bg-card/45 backdrop-blur-md text-foreground text-base font-semibold hover:bg-muted/50 active:scale-98 transition-all duration-300 shadow-sm cursor-pointer"
             >
               Book Consultation
               <ArrowUpRight className="h-4.5 w-4.5" />
-            </Link>
+            </button>
           </motion.div>
         </div>
 

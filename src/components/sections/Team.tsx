@@ -121,7 +121,13 @@ export default function Team() {
 
                 {/* Name & Role */}
                 <div className="text-center px-6">
-                  <h3 className="text-lg font-bold text-foreground tracking-tight">{member.name}</h3>
+                  {member.name === "Muhammad Hussain Mehdi" && "github" in member.socials ? (
+                    <a href={member.socials.github} target="_blank" rel="noopener noreferrer" className="hover:underline hover:text-primary transition-colors">
+                      <h3 className="text-lg font-bold text-foreground tracking-tight">{member.name}</h3>
+                    </a>
+                  ) : (
+                    <h3 className="text-lg font-bold text-foreground tracking-tight">{member.name}</h3>
+                  )}
                   <div className="flex items-center justify-center gap-1.5 mt-1">
                     <span
                       className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold"

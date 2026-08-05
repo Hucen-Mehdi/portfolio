@@ -71,6 +71,10 @@ export default function Contact() {
         colors: ["#2563EB", "#4F46E5", "#60A5FA", "#34D399"],
       });
 
+      // Redirect to WhatsApp
+      const whatsappText = `New Lead: ${formData.name}\nBusiness: ${formData.business || "N/A"}\nEmail: ${formData.email}\nPhone: ${formData.phone || "N/A"}\n\nProject Info: ${formData.message}`;
+      window.open(`https://wa.me/923044402111?text=${encodeURIComponent(whatsappText)}`, "_blank");
+
       // Reset form
       setFormData({
         name: "",
@@ -138,8 +142,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <span className="text-[10px] uppercase font-bold tracking-wider text-muted-foreground block">Email Us</span>
-                  <a href="mailto:hello@steadystatedev.com" className="text-sm font-semibold text-foreground hover:underline">
-                    hello@steadystatedev.com
+                  <a href="mailto:steadystatedev@gmail.com" className="text-sm font-semibold text-foreground hover:underline">
+                    steadystatedev@gmail.com
                   </a>
                 </div>
               </motion.div>
